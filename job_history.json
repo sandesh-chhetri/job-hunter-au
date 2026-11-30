@@ -1,11 +1,5 @@
 [
   {
-    "title": "Network Support Engineer",
-    "company": "Total IT Global",
-    "url": "https://au.indeed.com/viewjob?jk=325df02b7fc0b6ed",
-    "scraped_at": "2026-05-11T15:29:03.320058"
-  },
-  {
     "title": "IT Support Engineer I, Operations Technology Solutions",
     "company": "Amazon.com",
     "url": "https://au.indeed.com/viewjob?jk=7bf49e00d12bd0e0",
@@ -5998,5 +5992,11 @@
     "company": "V4 Services Pty Ltd",
     "url": "https://au.indeed.com/viewjob?jk=a4c143b9ccd989ef",
     "scraped_at": "2026-11-28T07:33:51.197737"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "Invita Pty Ltd trading as Sale by Design Homes",
+    "url": "https://au.indeed.com/viewjob?jk=76286c87c16fd404",
+    "scraped_at": "2026-11-30T07:43:09.255659"
   }
 ]
