@@ -1,29 +1,5 @@
 [
   {
-    "title": "IT Support Engineer I, Operations Technology Solutions",
-    "company": "Amazon.com",
-    "url": "https://au.indeed.com/viewjob?jk=9a162584fef50e9f",
-    "scraped_at": "2026-05-12T03:53:52.020448"
-  },
-  {
-    "title": "Training Administration Officer",
-    "company": "Engenco",
-    "url": "https://au.indeed.com/viewjob?jk=be5e59b9e57d461c",
-    "scraped_at": "2026-05-12T03:53:52.052279"
-  },
-  {
-    "title": "Business Analyst",
-    "company": "APM Employment Services",
-    "url": "https://au.indeed.com/viewjob?jk=904039172c78a5f8",
-    "scraped_at": "2026-05-12T03:53:52.063173"
-  },
-  {
-    "title": "Business Analyst",
-    "company": "Macquarie Group",
-    "url": "https://au.indeed.com/viewjob?jk=139011c0ec730621",
-    "scraped_at": "2026-05-12T03:53:52.065394"
-  },
-  {
     "title": "Service Desk Analyst",
     "company": "Anglicare Southern Queensland",
     "url": "https://au.indeed.com/viewjob?jk=e9deb2c655521656",
@@ -5998,5 +5974,29 @@
     "company": "Phorest",
     "url": "https://au.indeed.com/viewjob?jk=f85ac5d5181f3138",
     "scraped_at": "2026-12-01T15:36:40.715437"
+  },
+  {
+    "title": "Help Desk Support",
+    "company": "Harbour Works Group Pty Ltd",
+    "url": "https://au.indeed.com/viewjob?jk=f55fc4f17d083e33",
+    "scraped_at": "2026-12-02T13:44:42.107869"
+  },
+  {
+    "title": "Minerals Reporting Information Officer",
+    "company": "NT Government - Department of Mining and Energy",
+    "url": "https://au.indeed.com/viewjob?jk=1617b364fa32161f",
+    "scraped_at": "2026-12-02T13:44:42.152306"
+  },
+  {
+    "title": "Full Stack Developer (WordPress)",
+    "company": "GAMURS",
+    "url": "https://au.indeed.com/viewjob?jk=5d6107f12f35071b",
+    "scraped_at": "2026-12-02T13:44:42.171651"
+  },
+  {
+    "title": "AI Tester (Quality & Evaluation)",
+    "company": "readytech1",
+    "url": "https://au.indeed.com/viewjob?jk=a8153d419553de6f",
+    "scraped_at": "2026-12-02T13:44:42.181409"
   }
 ]
