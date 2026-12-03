@@ -1,23 +1,5 @@
 [
   {
-    "title": "Service Desk Analyst",
-    "company": "Anglicare Southern Queensland",
-    "url": "https://au.indeed.com/viewjob?jk=e9deb2c655521656",
-    "scraped_at": "2026-05-12T06:42:54.969749"
-  },
-  {
-    "title": "Accounts Payable Administrator",
-    "company": "WOTSO",
-    "url": "https://au.indeed.com/viewjob?jk=f87f57fd636318c1",
-    "scraped_at": "2026-05-12T06:42:55.015640"
-  },
-  {
-    "title": "Implementation Coordinator",
-    "company": "Reserve Bank of Australia",
-    "url": "https://au.indeed.com/viewjob?jk=f52bb0f9a1205944",
-    "scraped_at": "2026-05-12T06:42:55.022266"
-  },
-  {
     "title": "Governance Analyst",
     "company": "Coles Group",
     "url": "https://au.indeed.com/viewjob?jk=5b2338e09cf81921",
@@ -5998,5 +5980,23 @@
     "company": "readytech1",
     "url": "https://au.indeed.com/viewjob?jk=a8153d419553de6f",
     "scraped_at": "2026-12-02T13:44:42.181409"
+  },
+  {
+    "title": "Clinical Coder",
+    "company": "Queensland Health",
+    "url": "https://au.indeed.com/viewjob?jk=aa1bfd1d8e7fcf1e",
+    "scraped_at": "2026-12-03T17:59:34.751694"
+  },
+  {
+    "title": "Integration Tester",
+    "company": "Cognizant",
+    "url": "https://au.indeed.com/viewjob?jk=f64c69f5e692edec",
+    "scraped_at": "2026-12-03T17:59:34.808675"
+  },
+  {
+    "title": "Salesforce CRM Tester",
+    "company": "Cognizant",
+    "url": "https://au.indeed.com/viewjob?jk=d56cd8d725bdaef2",
+    "scraped_at": "2026-12-03T17:59:34.809187"
   }
 ]
