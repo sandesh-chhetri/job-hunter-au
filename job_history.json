@@ -1,11 +1,5 @@
 [
   {
-    "title": "Governance Analyst",
-    "company": "Coles Group",
-    "url": "https://au.indeed.com/viewjob?jk=5b2338e09cf81921",
-    "scraped_at": "2026-05-12T06:42:55.024952"
-  },
-  {
     "title": "Portfolio Leasing Specialist",
     "company": "Transport for NSW",
     "url": "https://au.indeed.com/viewjob?jk=b4a5529f982b305f",
@@ -5998,5 +5992,11 @@
     "company": "Cognizant",
     "url": "https://au.indeed.com/viewjob?jk=d56cd8d725bdaef2",
     "scraped_at": "2026-12-03T17:59:34.809187"
+  },
+  {
+    "title": "Capital Analyst",
+    "company": "Munich Re",
+    "url": "https://au.indeed.com/viewjob?jk=0036c2ee3b24ee47",
+    "scraped_at": "2026-12-04T10:11:24.890705"
   }
 ]
