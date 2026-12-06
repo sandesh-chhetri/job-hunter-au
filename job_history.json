@@ -1,11 +1,5 @@
 [
   {
-    "title": "Portfolio Leasing Specialist",
-    "company": "Transport for NSW",
-    "url": "https://au.indeed.com/viewjob?jk=b4a5529f982b305f",
-    "scraped_at": "2026-05-12T06:42:55.050800"
-  },
-  {
     "title": "IT Support Engineer I, Operations Technology Solutions",
     "company": "Amazon.com",
     "url": "https://au.indeed.com/viewjob?jk=f249826d4c2484bf",
@@ -5998,5 +5992,11 @@
     "company": "Munich Re",
     "url": "https://au.indeed.com/viewjob?jk=0036c2ee3b24ee47",
     "scraped_at": "2026-12-04T10:11:24.890705"
+  },
+  {
+    "title": "Resource Officer",
+    "company": "Virgin Australia",
+    "url": "https://au.indeed.com/viewjob?jk=d3ca32f8e6698e9b",
+    "scraped_at": "2026-12-06T22:43:32.196942"
   }
 ]
