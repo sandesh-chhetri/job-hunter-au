@@ -1,11 +1,5 @@
 [
   {
-    "title": "Business Analyst",
-    "company": "Michael Hill",
-    "url": "https://au.indeed.com/viewjob?jk=89f0f0b8962ac3b7",
-    "scraped_at": "2026-05-12T10:39:10.964498"
-  },
-  {
     "title": "Product Developer - Sydney",
     "company": "Woolworths Group Limited",
     "url": "https://au.indeed.com/viewjob?jk=329b4d8e6d8c1023",
@@ -5998,5 +5992,11 @@
     "company": "Procensol",
     "url": "https://au.indeed.com/viewjob?jk=0468c72e252c578a",
     "scraped_at": "2026-12-07T07:37:36.494053"
+  },
+  {
+    "title": "Authorised Reporting Officer (ARO) - Part Time (0.5 FTE) Surrey Hills, Victoria",
+    "company": "Oncall Group Australia",
+    "url": "https://au.indeed.com/viewjob?jk=aaaffc2121794394",
+    "scraped_at": "2026-12-07T21:39:37.198479"
   }
 ]
