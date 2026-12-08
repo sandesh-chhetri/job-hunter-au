@@ -1,11 +1,5 @@
 [
   {
-    "title": "Product Developer - Sydney",
-    "company": "Woolworths Group Limited",
-    "url": "https://au.indeed.com/viewjob?jk=df536fda95d83cb3",
-    "scraped_at": "2026-05-12T10:39:10.987245"
-  },
-  {
     "title": "Assessment Officer (Maryborough)",
     "company": "Queensland Government",
     "url": "https://au.indeed.com/viewjob?jk=ab85d06ecb60ff7f",
@@ -5998,5 +5992,11 @@
     "company": "Oncall Group Australia",
     "url": "https://au.indeed.com/viewjob?jk=278931cb48f70e8c",
     "scraped_at": "2026-12-08T10:40:24.045319"
+  },
+  {
+    "title": "ICT Business Analyst - Business Systems & Process Improvement",
+    "company": "Mulberry Group",
+    "url": "https://au.indeed.com/viewjob?jk=f72a7024171d33a0",
+    "scraped_at": "2026-12-08T23:25:55.455064"
   }
 ]
