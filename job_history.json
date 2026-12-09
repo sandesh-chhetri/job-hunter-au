@@ -1,41 +1,5 @@
 [
   {
-    "title": "Assessment Officer (Maryborough)",
-    "company": "Queensland Government",
-    "url": "https://au.indeed.com/viewjob?jk=ab85d06ecb60ff7f",
-    "scraped_at": "2026-05-12T14:41:49.235581"
-  },
-  {
-    "title": "Full-Stack/AI Developer (often called \u201cVibe Coder\u201d) - Adaptify",
-    "company": "Adaptify",
-    "url": "https://au.indeed.com/viewjob?jk=3b439489b41373be",
-    "scraped_at": "2026-05-12T14:41:49.320893"
-  },
-  {
-    "title": "IT Support Engineer I, Operations Technology Solutions",
-    "company": "Amazon.com",
-    "url": "https://au.indeed.com/viewjob?jk=eabded291a2f91f7",
-    "scraped_at": "2026-05-12T18:06:36.836518"
-  },
-  {
-    "title": "IT Support Engineer I, Operations Technology Solutions",
-    "company": "Amazon.com",
-    "url": "https://au.indeed.com/viewjob?jk=97a82dedf3f0c9c1",
-    "scraped_at": "2026-05-12T18:06:36.836922"
-  },
-  {
-    "title": "Onsite Associate IT Support",
-    "company": "Okta",
-    "url": "https://au.indeed.com/viewjob?jk=5857cc32a2322eb1",
-    "scraped_at": "2026-05-13T04:02:26.293814"
-  },
-  {
-    "title": "IT Support Engineer I, Operations Technology Solutions",
-    "company": "Amazon.com",
-    "url": "https://au.indeed.com/viewjob?jk=ac93e67926f70046",
-    "scraped_at": "2026-05-13T04:02:26.302727"
-  },
-  {
     "title": "IT Support Engineer I, Operations Technology Solutions",
     "company": "Amazon.com",
     "url": "https://au.indeed.com/viewjob?jk=e63308cbde62e6a7",
@@ -5998,5 +5962,41 @@
     "company": "Mulberry Group",
     "url": "https://au.indeed.com/viewjob?jk=f72a7024171d33a0",
     "scraped_at": "2026-12-08T23:25:55.455064"
+  },
+  {
+    "title": "IT Desktop Support Engineer",
+    "company": "Axiom Technologies",
+    "url": "https://au.indeed.com/viewjob?jk=d46315c306493cbb",
+    "scraped_at": "2026-12-09T10:53:26.727962"
+  },
+  {
+    "title": "IT Desktop Support Engineer",
+    "company": "Axiom Technologies",
+    "url": "https://au.indeed.com/viewjob?jk=ce53108a8e9725df",
+    "scraped_at": "2026-12-09T10:53:26.729912"
+  },
+  {
+    "title": "Assistance Coordinator - Tier 1",
+    "company": "Redion ANZ",
+    "url": "https://au.indeed.com/viewjob?jk=a37c8ec822e0933e",
+    "scraped_at": "2026-12-09T10:53:26.757813"
+  },
+  {
+    "title": "Commercial Analyst",
+    "company": "Adore Beauty",
+    "url": "https://au.indeed.com/viewjob?jk=fa1b9028bb413d31",
+    "scraped_at": "2026-12-09T10:53:26.785247"
+  },
+  {
+    "title": "Junior Risk Analyst/Liquidity Analyst",
+    "company": "Upway Australia Pty Ltd",
+    "url": "https://au.indeed.com/viewjob?jk=d8b94d28f8c06615",
+    "scraped_at": "2026-12-09T10:53:26.802943"
+  },
+  {
+    "title": "Junior ICT Web Administrator & Junior Database Administrator (Part-Time)",
+    "company": "Maximum Data Solutions",
+    "url": "https://au.indeed.com/viewjob?jk=a6fac5df5aa58573",
+    "scraped_at": "2026-12-09T10:53:26.811116"
   }
 ]
