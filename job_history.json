@@ -1,11 +1,5 @@
 [
   {
-    "title": "Credit Analyst",
-    "company": "Wayflyer PTY Limited",
-    "url": "https://au.indeed.com/viewjob?jk=83e432d429394392",
-    "scraped_at": "2026-05-13T10:37:30.012698"
-  },
-  {
     "title": "Full Stack Software Engineer \u00e2\u20ac\u201d Recently Acquired & Growing Australian FinTech!",
     "company": "The Argyle Network",
     "url": "https://au.indeed.com/viewjob?jk=cb2541b07cfeef11",
@@ -5998,5 +5992,11 @@
     "company": "Austin Group",
     "url": "https://au.indeed.com/viewjob?jk=b57b6811cc3197ec",
     "scraped_at": "2026-12-12T05:40:33.634078"
+  },
+  {
+    "title": "Insurance Claims Fraud Intelligence Analyst",
+    "company": "QBE",
+    "url": "https://au.indeed.com/viewjob?jk=333d75da7809d096",
+    "scraped_at": "2026-12-13T12:58:33.215941"
   }
 ]
