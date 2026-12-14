@@ -1,11 +1,5 @@
 [
   {
-    "title": "Full Stack Software Engineer \u00e2\u20ac\u201d Recently Acquired & Growing Australian FinTech!",
-    "company": "The Argyle Network",
-    "url": "https://au.indeed.com/viewjob?jk=cb2541b07cfeef11",
-    "scraped_at": "2026-05-13T10:37:30.050299"
-  },
-  {
     "title": "Software Engineer - Functional Programming (AU & NZ)",
     "company": "BELLROY",
     "url": "https://au.indeed.com/viewjob?jk=3d998a568f3b11e1",
@@ -5998,5 +5992,11 @@
     "company": "QBE",
     "url": "https://au.indeed.com/viewjob?jk=333d75da7809d096",
     "scraped_at": "2026-12-13T12:58:33.215941"
+  },
+  {
+    "title": "Desktop support engineer L1 /L2 (Casual)",
+    "company": "Swift Computers Pty Ltd",
+    "url": "https://au.indeed.com/viewjob?jk=c68ea479eff5f5c1",
+    "scraped_at": "2026-12-14T06:16:16.576413"
   }
 ]
