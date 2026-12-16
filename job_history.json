@@ -1,17 +1,5 @@
 [
   {
-    "title": "Software Engineer - Functional Programming (AU & NZ)",
-    "company": "BELLROY",
-    "url": "https://au.indeed.com/viewjob?jk=53cb500b15fe3f55",
-    "scraped_at": "2026-05-13T10:37:30.053518"
-  },
-  {
-    "title": "Software Engineer - Functional Programming (AU & NZ)",
-    "company": "BELLROY",
-    "url": "https://au.indeed.com/viewjob?jk=378c4c8de65eaf2e",
-    "scraped_at": "2026-05-13T10:37:30.054099"
-  },
-  {
     "title": "Informatica Integration Developers",
     "company": "FA-Tech Australia",
     "url": "https://au.indeed.com/viewjob?jk=df96951ae7a7324c",
@@ -5998,5 +5986,17 @@
     "company": "Nexpos Pty Ltd",
     "url": "https://au.indeed.com/viewjob?jk=0821bbeac8f0760c",
     "scraped_at": "2026-12-15T04:51:02.428568"
+  },
+  {
+    "title": "Medical Transcriptionist - IMES",
+    "company": "Queensland Health",
+    "url": "https://au.indeed.com/viewjob?jk=615ae0bf5d674cf4",
+    "scraped_at": "2026-12-16T03:37:43.414686"
+  },
+  {
+    "title": "Actuarial Analyst",
+    "company": "QBE",
+    "url": "https://au.indeed.com/viewjob?jk=216e21d9673e8660",
+    "scraped_at": "2026-12-16T03:37:43.458746"
   }
 ]
