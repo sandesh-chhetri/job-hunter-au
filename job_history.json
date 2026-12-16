@@ -1,11 +1,5 @@
 [
   {
-    "title": "Informatica Integration Developers",
-    "company": "FA-Tech Australia",
-    "url": "https://au.indeed.com/viewjob?jk=df96951ae7a7324c",
-    "scraped_at": "2026-05-13T10:37:30.054728"
-  },
-  {
     "title": "IT Support Engineer I, Operations Technology Solutions",
     "company": "Amazon.com",
     "url": "https://au.indeed.com/viewjob?jk=be224357b77dd415",
@@ -5998,5 +5992,11 @@
     "company": "QBE",
     "url": "https://au.indeed.com/viewjob?jk=216e21d9673e8660",
     "scraped_at": "2026-12-16T03:37:43.458746"
+  },
+  {
+    "title": "Developer Programmer",
+    "company": "Lummi in Colour",
+    "url": "https://au.indeed.com/viewjob?jk=65d2137e06fb6593",
+    "scraped_at": "2026-12-16T15:15:08.130093"
   }
 ]
