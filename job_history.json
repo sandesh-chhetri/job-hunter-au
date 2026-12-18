@@ -1,11 +1,5 @@
 [
   {
-    "title": "IT Support Engineer I, Operations Technology Solutions",
-    "company": "Amazon.com",
-    "url": "https://au.indeed.com/viewjob?jk=f1302be6eda9c8a6",
-    "scraped_at": "2026-05-14T04:01:28.990856"
-  },
-  {
     "title": "Administration Officer (Centralised Brisbane Support)",
     "company": "Golding Contractors",
     "url": "https://au.indeed.com/viewjob?jk=ac9922b65c26fb5f",
@@ -5998,5 +5992,11 @@
     "company": "Lycopodium",
     "url": "https://au.indeed.com/viewjob?jk=b4c295a61eb8fb2c",
     "scraped_at": "2026-12-17T14:59:19.917033"
+  },
+  {
+    "title": "Network/Systems Support Technician",
+    "company": "Aegis IT Solutions",
+    "url": "https://au.indeed.com/viewjob?jk=96133452aebdd30d",
+    "scraped_at": "2026-12-18T14:51:09.723774"
   }
 ]
